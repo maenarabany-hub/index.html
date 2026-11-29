@@ -269,3 +269,14 @@ def recolor_leds(img, color_bgr=(0.17, 0.02, 0.82), thresh=0.86, spill=0.35, reg
     glow = sum(cv2.GaussianBlur(core, (0, 0), h * r)[:, :, None] for r in (0.006, 0.02, 0.05)) / 3
     glow = np.clip(glow * 3.0, 0, 1) * col * spill * 2
     return np.clip(1 - (1 - tinted) * (1 - glow), 0, 1)
+
+
+def match_exposure(img, target_l):
+    """Ajuste la luminosité moyenne (L*, 0-100) par une courbe gamma : les blancs restent blancs."""
+    for _ in range(6):
+        cur = cv2.cvtColor(to_u8(img), cv2.COLOR_BGR2LAB)[:, :, 0].mean() / 2.55
+        if abs(cur - target_l) < 0.7:
+            break
+        g = np.clip((cur / target_l) ** 1.4, 0.6, 1.6)
+        img = np.clip(img, 0, 1) ** g
+    return img
