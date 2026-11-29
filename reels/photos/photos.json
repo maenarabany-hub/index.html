@@ -1,0 +1,6 @@
+[
+ {"src": "/root/.claude/uploads/2b89b733-b966-5a86-bd96-4d3699bc6c38/63ef7c11-image.jpg", "name": "1_groupe"},
+ {"src": "/root/.claude/uploads/2b89b733-b966-5a86-bd96-4d3699bc6c38/5e5e606e-image.jpg", "name": "2_miroir", "crop": [760, 560, 1080, 1350]},
+ {"src": "/root/.claude/uploads/2b89b733-b966-5a86-bd96-4d3699bc6c38/d3b7013a-image.jpg", "name": "3_kick"},
+ {"src": "/root/.claude/uploads/2b89b733-b966-5a86-bd96-4d3699bc6c38/0fad5e9b-image.jpg", "name": "4_mur", "crop": [0, 140, 1932, 2415]}
+]
