@@ -149,7 +149,7 @@ def s5():
 
 
 def s6():
-    b = blurred_bg(fr("plafond.jpg"), dark=0.42).convert("RGBA")
+    b = blurred_bg(C.load("banc.jpg"), dark=0.42).convert("RGBA")
     rule_head(b, 3, [[("UN CRÉNEAU POUR", WHITE)], [("NE RIEN FAIRE", CHERRY_T)]])
     card(b, 90, 470, W - 90, 640, r=40, fill=(250, 246, 244, 245))
     d = ImageDraw.Draw(b)
@@ -160,7 +160,7 @@ def s6():
     d.text((W - 120, 506), "maintenant", font=F("Regular", 26), fill=(140, 140, 140), anchor="ra")
     d.text((260, 548), "Rappel", font=F("SemiBold", 38), fill=INK)
     d.text((260, 596), "Ne rien faire · 18h – 19h", font=F("Regular", 34), fill=(50, 50, 50))
-    polaroid(b, fr("plafond.jpg"), W / 2, 880, 320, "c'est prévu", angle=-3, focus=(0.5, 0.35))
+    polaroid(b, C.load("banc.jpg"), W / 2, 880, 320, "c'est prévu", angle=-3, focus=(0.5, 0.45))
     d = ImageDraw.Draw(b)
     mixed(d, W / 2, 1150, [("Les 3h à fixer le plafond ?", False)], 36, anchor="ma")
     mixed(d, W / 2, 1198, [("Maintenant, elles sont prévues.", True)], 36, anchor="ma")

@@ -175,7 +175,7 @@ def s2():
     d = ImageDraw.Draw(b)
     d.text((70, 90), "20:47", font=F("SemiBold", 34), fill=INK)
     d.text((70, 170), "‹ Notes", font=F("Medium", 40), fill=CHERRY)
-    d.text((W / 2, 270), "Becoming Her · avant le show", font=F("Regular", 28), fill=(140, 135, 138), anchor="mm")
+    d.text((W / 2, 270), "Avant le show", font=F("Regular", 28), fill=(140, 135, 138), anchor="mm")
     y = 450
     d.text((80, y), "Avant d'entrer en scène,", font=F("Medium", 54), fill=INK)
     t = "ma checklist"
@@ -203,7 +203,7 @@ def s3():
     d = ImageDraw.Draw(b)
     d.text((70, y + 30), "Trois minutes seule avec moi-même.", font=F("Medium", 38), fill=WHITE)
     d.text((70, y + 82), "Puis je deviens quelqu'un d'autre.", font=F("Bold", 38), fill=WHITE)
-    polaroid(b, load("3_miroir.jpg"), 720, 960, 330, "juste avant", angle=-5, focus=(0.5, 0.25))
+    polaroid(b, load("miroir.jpg"), 720, 960, 330, "juste avant", angle=-5, focus=(0.5, 0.25))
     footer(b, 3)
     return b
 
@@ -277,7 +277,7 @@ def s7():
     d = ImageDraw.Draw(b)
     d.text((70, y + 30), "Raconte-moi en commentaire.", font=F("Medium", 38), fill=WHITE)
     pill(b, "Commente", 70, y + 110)
-    polaroid(b, load("2_mur.jpg"), 790, 960, 300, "becoming her", angle=-4, focus=(0.5, 0.25))
+    polaroid(b, load("2_mur.jpg"), 790, 960, 300, "et toi ?", angle=-4, focus=(0.5, 0.25))
     footer(b, 7)
     return b
 

@@ -174,7 +174,7 @@ def echauff():
     b = Image.new("RGBA", (W, H), CREAM + (255,))
     d = ImageDraw.Draw(b)
     frame_rule(d, 1, total)
-    ph = cover(img(FR / "salle.jpg"), 600, 640, (0.5, 0.35))
+    ph = cover(img(PH / "mur_led.jpg"), 600, 640, (0.5, 0.25))
     m = Image.new("L", ph.size, 0)
     ImageDraw.Draw(m).rounded_rectangle((0, 0, 600, 940), 300, fill=255)
     b.paste(ph, ((W - 600) // 2, 170), m)
