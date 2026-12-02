@@ -1,47 +1,43 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8">
 <title>Bannière LinkedIn Maena</title>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--noir:#08080F;--violet:#7B5EA7;--violet-vif:#9B6FD4;--violet-clair:#C4A0F0;--gris-clair:#C8C4D8}
+:root{--beige:#EFE5D6;--beige-fonce:#E3D5C0;--cerise:#B0122B;--cerise-vif:#D01D3A;--encre:#1E1414}
 *{margin:0;padding:0;box-sizing:border-box}
-body{width:1584px;height:396px;background:var(--noir);overflow:hidden;font-family:'DM Sans',sans-serif;color:#fff}
-.b{position:relative;width:1584px;height:396px;overflow:hidden;background:var(--noir)}
-.g1{position:absolute;right:60px;top:-280px;width:1000px;height:760px;border-radius:50%;background:radial-gradient(ellipse,rgba(123,94,167,.34) 0%,transparent 65%)}
-.g2{position:absolute;left:-220px;bottom:-320px;width:760px;height:620px;border-radius:50%;background:radial-gradient(ellipse,rgba(155,111,212,.15) 0%,transparent 65%)}
-/* traits de mouvement */
-.streaks{position:absolute;inset:0;transform:skewX(-24deg)}
-.s{position:absolute;height:3px;border-radius:3px;background:linear-gradient(90deg,transparent,rgba(196,160,240,.7))}
-/* mot géant en fond */
-.ghost{position:absolute;right:70px;bottom:-8px;font-family:'Anton',sans-serif;font-size:200px;line-height:1;letter-spacing:6px;color:transparent;-webkit-text-stroke:1.5px rgba(196,160,240,.09);white-space:nowrap}
+body{width:1584px;height:396px;overflow:hidden;font-family:'DM Sans',sans-serif;color:var(--encre);background:var(--beige)}
+.b{position:relative;width:1584px;height:396px;overflow:hidden;background:var(--beige)}
+/* grandes bandes diagonales cerise */
+.band{position:absolute;top:-60px;height:520px;transform:skewX(-20deg);background:var(--cerise)}
+.band.b1{left:470px;width:26px;opacity:.95}
+.band.b2{left:512px;width:10px;opacity:.6}
+.band.b3{left:536px;width:4px;opacity:.35}
+.ghost{position:absolute;right:56px;bottom:-14px;font-family:'Anton',sans-serif;font-size:210px;line-height:1;letter-spacing:6px;color:transparent;-webkit-text-stroke:2px rgba(176,18,43,.11);white-space:nowrap}
 .content{position:absolute;right:96px;top:0;height:100%;width:900px;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;text-align:right}
-.eyebrow{display:flex;align-items:center;gap:14px;font-size:13px;letter-spacing:4.5px;text-transform:uppercase;color:var(--violet-clair);font-weight:500;margin-bottom:14px}
-.eyebrow::before{content:'';width:48px;height:1px;background:linear-gradient(90deg,transparent,var(--violet-clair))}
-h1{font-family:'Anton',sans-serif;font-weight:400;font-size:84px;line-height:.98;letter-spacing:1px;text-transform:uppercase}
-h1 em{font-family:'Playfair Display',serif;font-style:italic;text-transform:none;letter-spacing:0;color:var(--violet-clair);font-size:76px}
-.roles{display:flex;gap:10px;margin-top:24px}
-.tag{font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gris-clair);padding:9px 16px;border:1px solid rgba(155,111,212,.32);border-radius:3px;background:rgba(123,94,167,.08)}
-.tag b{color:#fff;font-weight:600}
-.tag.crew{color:#fff;border:none;background:linear-gradient(135deg,var(--violet),var(--violet-vif));font-weight:600;box-shadow:0 6px 24px rgba(123,94,167,.45)}
-.line{position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,transparent 30%,var(--violet-vif),transparent)}
+.eyebrow{display:flex;align-items:center;gap:14px;font-size:14px;letter-spacing:5px;text-transform:uppercase;color:var(--cerise);font-weight:700;margin-bottom:10px}
+.eyebrow::before{content:'';width:48px;height:2px;background:var(--cerise)}
+h1{font-family:'Anton',sans-serif;font-weight:400;font-size:86px;line-height:1.06;letter-spacing:1px;text-transform:uppercase}
+h1 .r{color:var(--cerise)}
+.roles{display:flex;gap:10px;margin-top:22px;align-items:center}
+.tag{font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--encre);padding:9px 16px;border:1.5px solid rgba(30,20,20,.25);border-radius:3px;font-weight:500}
+.tag b{font-weight:700}
+.tag.crew{color:#fff;border-color:var(--cerise);background:var(--cerise);font-weight:600}
+.mail{margin-top:16px;font-size:16px;font-weight:600;letter-spacing:.5px;display:flex;align-items:center;gap:10px}
+.mail svg{width:18px;height:18px;stroke:var(--cerise)}
+.line{position:absolute;left:0;right:0;bottom:0;height:6px;background:var(--cerise)}
 </style></head>
 <body><div class="b">
-<div class="g1"></div><div class="g2"></div>
+<div class="band b1"></div><div class="band b2"></div><div class="band b3"></div>
 <div class="ghost">FLEXMOV</div>
-<div class="streaks">
-  <div class="s" style="left:430px;top:70px;width:260px;opacity:.55"></div>
-  <div class="s" style="left:520px;top:92px;width:140px;opacity:.3;height:2px"></div>
-  <div class="s" style="left:470px;top:300px;width:200px;opacity:.4;height:2px"></div>
-  <div class="s" style="left:560px;top:322px;width:110px;opacity:.6"></div>
-</div>
 <div class="content">
   <div class="eyebrow">Maena Rabany</div>
-  <h1>Danser. Performer.<br><em>se dépasser.</em></h1>
+  <h1>Danser. Performer.<br><span class="r">Se dépasser.</span></h1>
   <div class="roles">
     <span class="tag"><b>Prof</b> de danse</span>
     <span class="tag"><b>Future coach</b> sportif</span>
     <span class="tag crew">Fondatrice · FLEXMOV Crew — Shows &amp; événements</span>
   </div>
+  <div class="mail"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>maenarabany@gmail.com</div>
 </div>
 <div class="line"></div>
 </div></body></html>
