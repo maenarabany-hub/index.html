@@ -110,7 +110,7 @@ def mythes():
     ]
     slides = []
     # couverture
-    b = cover(img(FR / "face2.jpg"), focus=(0.5, 0.2)).convert("RGBA")
+    b = cover(img(PH / "mur_led.jpg"), focus=(0.5, 0.3)).convert("RGBA")
     b = Image.alpha_composite(b, Image.new("RGBA", b.size, (12, 8, 10, 120)))
     d = ImageDraw.Draw(b)
     C.label(b, "Parole de prof de danse", W / 2, 640, anchor="ma")
@@ -155,7 +155,7 @@ BORDEAUX = (110, 16, 36)
 
 def frame_rule(d, n, total):
     d.line((70, 90, W - 70, 90), fill=BORDEAUX, width=2)
-    d.text((70, 104), "BECOMING HER — DANSE", font=F("Medium", 24), fill=BORDEAUX)
+    d.text((70, 104), "MAENA — DANSE", font=F("Medium", 24), fill=BORDEAUX)
     d.text((W - 70, 104), f"{n} / {total}", font=F("Medium", 24), fill=BORDEAUX, anchor="ra")
     d.line((70, H - 90, W - 70, H - 90), fill=BORDEAUX, width=2)
     d.text((W / 2, H - 70), "@maenarbny", font=Bi(30), fill=BORDEAUX, anchor="ma")
@@ -231,7 +231,7 @@ def echauff():
     b = Image.new("RGBA", (W, H), CREAM + (255,))
     d = ImageDraw.Draw(b)
     frame_rule(d, 6, total)
-    ph = cover(img(FR / "face.jpg"), 420, 520, (0.5, 0.2))
+    ph = cover(img(PH / "feuille.jpg"), 420, 520, (0.5, 0.35))
     b.paste(ph, ((W - 420) // 2, 200))
     d.rectangle(((W - 420) // 2 - 14, 186, (W + 420) // 2 + 14, 734), outline=BORDEAUX, width=3)
     d.text((W / 2, 800), "Enregistre-le", font=Bd(100), fill=INK, anchor="ma")
@@ -265,7 +265,7 @@ def dm_header(b, sub="Actif(ve) maintenant"):
     d = ImageDraw.Draw(b)
     d.rectangle((0, 0, W, 190), fill=WHITE)
     d.text((70, 95), "‹", font=F("Regular", 70), fill=INK, anchor="lm")
-    av = cover(img(FR / "face.jpg"), 90, 90, (0.5, 0.2))
+    av = cover(img(PH / "feuille.jpg").crop((560, 700, 1060, 1200)), 90, 90, (0.5, 0.5))
     m = Image.new("L", (90, 90), 0)
     ImageDraw.Draw(m).ellipse((0, 0, 90, 90), fill=255)
     b.paste(av, (130, 50), m)
@@ -291,7 +291,7 @@ def tip_slide(n, q, answer, extra):
 def mannequin():
     slides = []
     # couverture : notif de DM sur photo
-    b = cover(img(PH / "2_mur.jpg"), focus=(0.5, 0.35)).convert("RGBA")
+    b = cover(img(PH / "banc.jpg"), focus=(0.5, 0.5)).convert("RGBA")
     b = Image.alpha_composite(b, Image.new("RGBA", b.size, (10, 6, 8, 110)))
     C.title(b, [[("TU M'AS DEMANDÉ", WHITE)], [("COMMENT SE LANCER", WHITE)], [("EN MANNEQUINAT", CHERRY_T)]],
             W / 2, 520, 120, align="mm")

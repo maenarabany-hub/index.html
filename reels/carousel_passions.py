@@ -35,7 +35,7 @@ def mixed(d, x, y, parts, size=38, color=WHITE, anchor="la"):
 
 
 def s1():
-    b = cover(fr("face.jpg"), focus=(0.5, 0.2)).convert("RGBA")
+    b = cover(C.load("annecy.jpg"), focus=(0.5, 0.42)).convert("RGBA")
     g = Image.new("RGBA", b.size, (0, 0, 0, 0))
     gd = ImageDraw.Draw(g)
     for i in range(640):
@@ -85,7 +85,7 @@ def s2():
 
 
 def s3():
-    b = blurred_bg(fr("face2.jpg"), dark=0.4).convert("RGBA")
+    b = blurred_bg(C.load("banc.jpg"), dark=0.4).convert("RGBA")
     label(b, "Ma méthode", 70, 470)
     y = title(b, [[("3 RÈGLES POUR", WHITE)], [("TOUT FAIRE", CHERRY_T)]], 70, 530, 160)
     mixed(ImageDraw.Draw(b), 70, y + 30, [("Sans m'épuiser. ", False), ("Sans choisir.", True)], 42)
@@ -154,9 +154,9 @@ def s6():
     card(b, 90, 470, W - 90, 640, r=40, fill=(250, 246, 244, 245))
     d = ImageDraw.Draw(b)
     d.rounded_rectangle((120, 500, 230, 610), 26, fill=CHERRY)
-    d.text((175, 555), "her", font=C.ImageFont.truetype(str(C.ROOT / "fonts" / "NotoSerifDisplay-500-italic.ttf"), 50),
+    d.text((175, 555), "M", font=A(58),
            fill=BLUSH, anchor="mm")
-    d.text((260, 506), "BECOMING HER", font=F("SemiBold", 28), fill=(90, 90, 90))
+    d.text((260, 506), "AGENDA", font=F("SemiBold", 28), fill=(90, 90, 90))
     d.text((W - 120, 506), "maintenant", font=F("Regular", 26), fill=(140, 140, 140), anchor="ra")
     d.text((260, 548), "Rappel", font=F("SemiBold", 38), fill=INK)
     d.text((260, 596), "Ne rien faire · 18h – 19h", font=F("Regular", 34), fill=(50, 50, 50))
@@ -204,13 +204,13 @@ def s7():
 
 
 def s8():
-    b = blurred_bg(fr("face3.jpg"), dark=0.36).convert("RGBA")
+    b = blurred_bg(C.load("feuille.jpg"), dark=0.36).convert("RGBA")
     label(b, "Et toi ?", 70, 260)
     y = title(b, [[("TU JONGLES AVEC", WHITE)], [("COMBIEN DE PASSIONS ", CHERRY_T), ("?", WHITE)]], 70, 320, 112)
     d = ImageDraw.Draw(b)
     d.text((70, y + 30), "Dis-le-moi en commentaire.", font=F("Medium", 38), fill=WHITE)
     pill(b, "Enregistre", 70, y + 110)
-    polaroid(b, fr("face.jpg"), 780, 960, 300, "becoming her", angle=-4, focus=(0.5, 0.2))
+    polaroid(b, C.load("feuille.jpg"), 780, 960, 300, "à toi !", angle=-4, focus=(0.5, 0.3))
     footer(b, 8)
     return b
 
