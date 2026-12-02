@@ -1,85 +1,83 @@
 # Stories – semaine du 30 novembre 2026
 
-4 séquences + 1 bonus, construites sur les tendances de la semaine.
-🖼️ = visuel prêt (PNG dans ce dossier) · 🎥 = à filmer toi-même.
-Les zones en pointillés = l'endroit où poser le vrai sticker Insta (sondage, question, quiz).
+Ligne : **ma vie, sans filtre** · signature « Sans filtre, comme toujours 🍒 »
+Charte : cerise `#6E1519` + blanc en capitales (étiquettes), rose `#F0B3BD` en serif italique (titres), fond bordeaux très foncé.
 
-> Pourquoi plein de stickers : selon Metricool, les réponses aux stories sont en forte hausse,
-> alors que les comptes postent moins de stories. Une story qui pose une question rapporte plus.
+Ces stories se glissent dans ta routine de story « midi » (sondage ou question) de ton planning.
+Le matin, garde café + chat. Le soir, garde le Marché.
+
+**Deux versions de chaque visuel :**
+- `story-X-X.png` : avec fond bordeaux, prête à poster telle quelle.
+- `overlays/story-X-X-texte-seul.png` : texte sur fond transparent, à poser **par-dessus ta photo ou ta vidéo** (comme sur ta page identité). Ajoute-la comme sticker photo dans Insta, ou en calque dans CapCut ou Canva. Elle rend mieux sur un plan plutôt sombre.
+
+Les zones en pointillés montrent où poser le vrai sticker Insta.
+🖼️ = visuel prêt · 🎥 = à filmer pendant ce que tu fais déjà (5 min max).
 
 ---
 
-## 1 · Lundi · Discipline — « Bonne ou mauvaise rep ? »
-**Tendance :** format « je fais la mauvaise rep, puis je la corrige » (fitness TikTok/Insta) — *à confirmer, une seule source*.
+## Lundi · Danse (cours 17h15)
+**Trend :** « Born From Culture » : des groupes dansent leurs danses traditionnelles sur *Mask Off* de Future (lancé en juin, des vidéos à plus d'1 M de vues en novembre).
 
-| # | Type | Contenu |
-|---|------|---------|
-| 1 | 🖼️ `story-1-1` | Intro du quiz |
-| 2 | 🎥 | Squat avec les genoux qui rentrent. Sticker **Quiz** : « Bonne ou mauvaise ? » |
-| 3 | 🎥 | La version corrigée. Texte : « La bonne 👇 genoux dans l'axe des pieds » |
-| 4 | 🖼️ `story-1-4` | « Moins de poids, plus de contrôle » + sticker **Question** |
+| # | | Contenu |
+|---|---|---|
+| 1 | 🖼️ `1-1` | Le trend (version texte seul : par-dessus une vidéo du trend repartagée) |
+| 2 | 🖼️ `1-2` | « Je le fais en cours ce soir ? » + **sondage** |
+| 3 | 🎥 | Le soir : 5 s du cours en train d'essayer (avec l'accord des élèves) |
+| 4 | 🖼️ `1-3` | « C'est quoi ta danse ? » + **question** |
 
-Effort : rapide (téléphone posé à la salle).
+## Mardi · Salle n°1
+**Format :** « une rep nulle / une rep propre » (fitness TikTok, à confirmer). Ça reste dans ton humour sur toi, comme le POV leg day.
 
-## 2 · Mercredi · Danse — « Born From Culture » (Mask Off)
-**Tendance :** des groupes dansent leurs danses traditionnelles sur *Mask Off* de Future. Lancé en juin, encore en train de grimper en novembre (vidéos à plus d'1 M de vues).
+| # | | Contenu |
+|---|---|---|
+| 1 | 🖼️ `2-1` | Le jeu (texte seul : par-dessus ton plan dans la voiture) |
+| 2 | 🎥 | Une rep nulle + une rep propre. Sticker **quiz** : « Laquelle est la bonne ? » |
+| 3 | 🖼️ `2-2` | « Toi aussi tu triches sur tes squats ? » + **sondage** |
+| 4 | 🎥 | Partage de ton Reel #171 du midi |
 
-| # | Type | Contenu |
-|---|------|---------|
-| 1 | 🖼️ `story-2-1` | Présentation du trend |
-| 2 | 🎥 | Repartage d'une vidéo du trend que tu aimes (cite le compte), ou 5 s de ta réaction |
-| 3 | 🖼️ `story-2-3` | « On le fait en cours ? » + sticker **Sondage** |
-| 4 | 🖼️ `story-2-4` | « C'est quoi ta danse à toi ? » + sticker **Question** |
+## Vendredi · Tenue avant le Marché
+**Trend :** jean écru et franges repérés sur Insta cette semaine (Janette Magazine, 1er déc.).
 
-Si le sondage dit oui → c'est ton Reel de la semaine prochaine avec tes élèves.
-Effort : rapide.
+| # | | Contenu |
+|---|---|---|
+| 1 | 🖼️ `3-1` | « C'est toi qui m'habilles ce week-end » |
+| 2 | 🖼️ `3-2` | Jean écru vs jean brut + **sondage** (texte seul : par-dessus une photo des deux jeans) |
+| 3 | 🖼️ `3-3` | Franges vs fourrure + **sondage** |
+| 4 | 🖼️ `3-4` | « Résultat dimanche » + sticker **rappel** |
 
-## 3 · Vendredi · Style — « This or That hiver »
-**Tendance :** les formats « this or that » en story + le jean écru et la veste à franges repérés sur Insta cette semaine (Janette Magazine, 1er décembre).
+Pas ces pièces dans ton dressing ? Dis-le-moi et je change les mots.
 
-| # | Type | Contenu |
-|---|------|---------|
-| 1 | 🖼️ `story-3-1` | Intro |
-| 2 | 🖼️ `story-3-2` | Jean écru vs jean brut + sticker **Sondage** (A / B) |
-| 3 | 🖼️ `story-3-3` | Veste à franges vs fausse fourrure + sticker **Sondage** |
-| 4 | 🖼️ `story-3-4` | « Résultat dimanche en GRWM » + sticker **Rappel** |
+## Dimanche · Bilan
+**Trend :** « J'ai l'impression de rien avoir fait cette année », avec un retournement à la fin.
 
-Astuce : ajoute en sticker photo une petite photo de chaque pièce sur les rounds 1 et 2.
-Pas la pièce exacte ? Change le texte, garde le principe.
-Effort : rapide.
+| # | | Contenu |
+|---|---|---|
+| 1 | 🖼️ `4-1` | Le hook |
+| 2–7 | 🎥 | 6 photos ou clips de ton année, un par story, avec juste le mois écrit en petit : la fondue, le leg day, le canyoning, le crew, le Sans Filtre Club, le Marché… |
+| 8 | 🖼️ `4-2` | « …en fait, j'ai juste pas arrêté. » |
+| 9 | 🖼️ `4-3` | « T'es fière de quoi en 2026 ? » + **question** |
 
-## 4 · Dimanche · Vraie vie — « J'ai l'impression d'avoir rien fait cette année »
-**Tendance :** le format bilan de fin d'année « I feel like I haven't done much this year », avec un retournement à la fin : en fait tu as fait plein de choses.
+Son : *Last Christmas* ou *It's Beginning to Look a Lot Like Christmas* (dans les audios qui montent).
+Dimanche soir, ajoute la tenue votée vendredi.
 
-| # | Type | Contenu |
-|---|------|---------|
-| 1 | 🖼️ `story-4-1` | « J'ai l'impression de n'avoir rien fait cette année… » |
-| 2–7 | 🎥 | 6 photos ou clips de ton année, un par story, avec juste le mois en petit (ex. « mars »). Mélange les 4 piliers : un cours, la salle, une tenue, une adresse d'Annecy à croquer… |
-| 8 | 🖼️ `story-4-8` | « …en fait je suis juste en train de devenir elle » |
-| 9 | 🖼️ `story-4-9` | « T'es fière de quoi cette année ? » + sticker **Question** |
-
-Son : un titre de Noël doux (*Last Christmas* ou *It's Beginning to Look a Lot Like Christmas* sont dans les audios qui montent).
-Bonus : repartage les meilleures réponses du sticker lundi.
-Effort : moyen (trier ta galerie).
-
-## 5 · Bonus · Vraie vie — « Cher Père Noël »
-`story-5-1` : ta liste Becoming Her + sticker **Question** « Et toi, ta liste ? ».
-À poster quand tu veux en décembre.
+## Bonus Noël
+`5-1` : « Cher Père Noël, cette année… » + **question** « Et toi, ta liste ? ». À poster quand tu veux en décembre.
 
 ---
 
 ## ⭐ Ma reco
-Si tu n'en fais qu'une, fais la **séquence 4 (le bilan)**. C'est le format du moment, il résume
-parfaitement « Becoming Her », et le sticker question va te faire des réponses.
+Si tu n'en fais qu'une, fais **le bilan du dimanche**. C'est le format du moment, c'est 100 % ta vie sans filtre,
+et une question qui demande un vrai vécu fait plus répondre qu'un conseil.
 
 ## Écarté volontairement
-- « Dear Santa, I'm a size… » : la version originale joue sur la taille et le corps. Je l'ai transformée en liste de vœux (bonus).
-- « We felt the mog across the gym » : en train de s'essouffler, et ça ne colle pas à ta ligne.
+- « Dear Santa, I'm a size… » : la blague porte sur la taille et le corps. Je l'ai transformée en liste de vœux (bonus).
+- « We felt the mog across the gym » : il s'essouffle déjà.
+- Les phrases façon coach (« moins de poids, plus de contrôle ») : ton audit montre que le conseil sans ton « je » ne marche pas.
 
 ## Sources
-- Born From Culture / Mask Off : [meme.com](https://meme.com/memes/born-from-culture-culture-mask-off), [Wikipedia (2026 is the new 2016)](https://en.wikipedia.org/wiki/2026_is_the_new_2016)
-- Bilan de fin d'année + « Dear Santa » : [NewEngen Instagram trends](https://newengen.com/insights/instagram-trends/), [startups.co.uk](https://startups.co.uk/news/social-media-trends-december-2026/), [mean.ceo](https://blog.mean.ceo/viral-trends-on-social-media-december-2026/)
+- Born From Culture / Mask Off : [meme.com](https://meme.com/memes/born-from-culture-culture-mask-off), [Wikipedia](https://en.wikipedia.org/wiki/2026_is_the_new_2016)
+- Bilan + « Dear Santa » : [NewEngen](https://newengen.com/insights/instagram-trends/), [startups.co.uk](https://startups.co.uk/news/social-media-trends-december-2026/)
 - Réponses aux stories : [Metricool](https://metricool.com/instagram-trends/)
-- Mode : [Janette Magazine](https://janette.lu/vu-sur-les-reseaux-la-veste-a-franges-le-triangle-en-laine-les-dernieres-tendances-mode-dinstagram/), [Who What Wear](https://whowhatwear.com/fashion/trends/french-girl-2026-trends-to-wear-with-jeans)
-- Fitness : [tryvolume](https://tryvolume.app/working/fitness), [Virlo](https://virlo.ai/trends/we-felt-the-mog-across-the-gym), [NewEngen fitness](https://newengen.com/insights/social-media-fitness-trends/)
+- Mode : [Janette Magazine](https://janette.lu/vu-sur-les-reseaux-la-veste-a-franges-le-triangle-en-laine-les-dernieres-tendances-mode-dinstagram/)
+- Fitness : [tryvolume](https://tryvolume.app/working/fitness), [Virlo](https://virlo.ai/trends/we-felt-the-mog-across-the-gym)
 - Sons : [Snaplytics](https://instagram-trending.snaplytics.io/), [SocialBee](https://socialbee.com/blog/trending-instagram-songs-this-week/)
